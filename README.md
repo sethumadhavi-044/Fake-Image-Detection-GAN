@@ -1,5 +1,5 @@
 # Fake-Image-Detection-GAN
-# Fake Image Detection Using GAN
+
 
 ## Project Overview
 This project focuses on detecting AI-generated fake images and distinguishing them from real images using deep learning techniques.
